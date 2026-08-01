@@ -28,6 +28,22 @@ This project detects stress in speech using an **Attention-BiLSTM** architecture
 | Attention-BiLSTM | 0.777 | 0.738 | 0.853 |
 | **Ensemble (Proposed)** | **0.794** | **0.766** | 0.852 |
 
+# 📈 Results
+
+## Model Comparison
+
+<p align="center">
+  <img src="model_comparison.png" width="850">
+</p>
+
+---
+
+## ROC Curve
+
+<p align="center">
+  <img src="roc_curve.png" width="700">
+</p>
+
 ## Training Setup
 - Framework: PyTorch
 - Batch size: 8 | Learning rate: 3e-4 | Epochs: 25
