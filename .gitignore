@@ -1,0 +1,22 @@
+# Virtual environments
+venv_gpu/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Dataset
+Data/
+Data_seq/
+
+# Model outputs
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# Numpy predictions
+*.npy
